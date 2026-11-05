@@ -180,6 +180,7 @@ class Grid(BaseModel):
     can_read                = models.BooleanField(default=False)
     can_update              = models.BooleanField(default=False)
     can_delete              = models.BooleanField(default=False)
+    can_import              = models.BooleanField(default=False)
     selectable              = models.BooleanField(default=False)
     display_pk              = models.BooleanField(default=True)
     create_button_label     = models.CharField(max_length= 30, blank=False, unique=False, primary_key=False, default='Add')
