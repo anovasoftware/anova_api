@@ -3,6 +3,7 @@ from typing import Optional, Type as TypingType, cast
 from django.db.models import Model
 from typing import cast
 
+from apps.res.api_views.res_api_views import ResCoreAPIView
 from core.api_views.table_api_views import PublicTableAPIView
 from core.utilities.api_utilities import model_to_field_dict
 from core.utilities.date_utilities import get_date_from_flag
@@ -419,12 +420,13 @@ class FormAPIView(CoreAPIView):
 
         return response
 
-
 class PublicFormAPIView(PublicAPIView, FormAPIView):
     pass
 
-
 class AuthorizedFormAPIView(AuthorizedAPIView, FormAPIView):
+    pass
+
+class AuthorizedResFormAPIView(AuthorizedFormAPIView, ResCoreAPIView):
     pass
 
 

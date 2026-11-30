@@ -1739,5 +1739,22 @@
       "last_updated": "2025-11-30 00:00+0000"  
     }
   }
+,  {
+    "model": "base.ClientPerson",
+    "pk": "A00000",
+    "fields": {
+      "client_id": "000",
+      "person_id": "A00000",
+      "type_id": "000",
+      "status_id": "001",
+      "start_date": "1900-01-01 00:00+0000",
+      "end_date": "2099-12-31 00:00+0000",
+      "effective_status_id": "021",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-11-26 00:00+0000",
+      "last_updated": "2026-11-26 00:00+0000"  
+    }
+  }
 
 ]

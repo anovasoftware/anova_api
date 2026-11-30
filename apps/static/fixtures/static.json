@@ -5029,26 +5029,11 @@
     "fields": {
       "type_id": "000",
       "status_id": "001",
+      "default_currency_id": "00",
       "code": "N/A",
       "description": "Not Applicable",
       "grouping": "All",
       "client_key": "NOT_APPLICABLE",
-      "static_flag": "Y",
-      "internal_comment": "",
-      "created_date": "2025-03-10 00:00+0000",
-      "last_updated": "2025-03-10 00:00+0000"  
-    }
-  }
-,  {
-    "model": "static.Client",
-    "pk": "999",
-    "fields": {
-      "type_id": "000",
-      "status_id": "001",
-      "code": "TBA",
-      "description": "To Be Announced",
-      "grouping": "All",
-      "client_key": "TO_BE_ANNOUNCED",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2025-03-10 00:00+0000",
@@ -5062,6 +5047,7 @@
       "parent_client_id": "000",
       "type_id": "004",
       "status_id": "001",
+      "default_currency_id": "01",
       "code": "A21",
       "description": "Antarctica 21",
       "grouping": "Cruise Line",
@@ -5079,6 +5065,7 @@
       "parent_client_id": "000",
       "type_id": "004",
       "status_id": "001",
+      "default_currency_id": "01",
       "code": "GADV",
       "description": "G Adventures",
       "grouping": "Cruise Line",
@@ -5096,6 +5083,7 @@
       "parent_client_id": "000",
       "type_id": "004",
       "status_id": "001",
+      "default_currency_id": "01",
       "code": "VTA",
       "description": "Voyage to Antiquity",
       "grouping": "Cruise Line",
@@ -5113,6 +5101,7 @@
       "parent_client_id": "000",
       "type_id": "02G",
       "status_id": "001",
+      "default_currency_id": "01",
       "code": "ANOVA",
       "description": "AovaSea",
       "grouping": "Hotel Operator",
@@ -5130,6 +5119,7 @@
       "parent_client_id": "000",
       "type_id": "004",
       "status_id": "001",
+      "default_currency_id": "01",
       "code": "HONEST",
       "description": "Honest Holdings",
       "grouping": "Cruise Line",
@@ -5138,6 +5128,23 @@
       "internal_comment": "",
       "created_date": "2026-09-03 00:00+0000",
       "last_updated": "2026-09-03 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.Client",
+    "pk": "999",
+    "fields": {
+      "type_id": "000",
+      "status_id": "001",
+      "default_currency_id": "00",
+      "code": "TBA",
+      "description": "To Be Announced",
+      "grouping": "All",
+      "client_key": "TO_BE_ANNOUNCED",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2025-03-10 00:00+0000",
+      "last_updated": "2025-03-10 00:00+0000"  
     }
   }
 ,  {
@@ -7327,7 +7334,7 @@
       "row_action": "update",
       "data_source_application": "res",
       "data_source_model_name": "Event",
-      "order_by": "event_start_date",
+      "order_by": "-event_start_date",
       "grouping": "Cruise Setup",
       "grid_key": "SELECT_EVENT_FOR_PRICING",
       "static_flag": "Y",
@@ -14454,17 +14461,17 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01903",
+    "pk": "01904",
     "fields": {
       "form_id": "019",
       "type_id": "03P",
       "status_id": "001",
-      "order_by": "03",
+      "order_by": "04",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
       "label": "Primary Contact Email Address",
-      "name": "contact_person_id",
+      "name": "contact_client_person_id",
       "mapping_name": "",
       "default_value": "",
       "rows": 0,
@@ -14488,17 +14495,17 @@
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-09-01 00:00+0000",
-      "last_updated": "2026-09-03 00:00+0000"  
+      "last_updated": "2026-11-27 00:00+0000"  
     }
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01904",
+    "pk": "01905",
     "fields": {
       "form_id": "019",
       "type_id": "028",
       "status_id": "001",
-      "order_by": "04",
+      "order_by": "05",
       "custom_flag": "Y",
       "control_type": "",
       "tab_name": "Detail",
@@ -14532,12 +14539,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01905",
+    "pk": "01906",
     "fields": {
       "form_id": "019",
       "type_id": "02R",
       "status_id": "002",
-      "order_by": "05",
+      "order_by": "06",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14571,12 +14578,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01906",
+    "pk": "01907",
     "fields": {
       "form_id": "019",
       "type_id": "02R",
       "status_id": "002",
-      "order_by": "06",
+      "order_by": "07",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14610,12 +14617,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01907",
+    "pk": "01908",
     "fields": {
       "form_id": "019",
       "type_id": "02R",
       "status_id": "001",
-      "order_by": "07",
+      "order_by": "08",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14649,19 +14656,19 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01908",
+    "pk": "01909",
     "fields": {
       "form_id": "019",
       "type_id": "03N",
       "status_id": "001",
-      "order_by": "08",
+      "order_by": "09",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
       "label": "Rooms",
       "name": "reservation_rooms",
       "mapping_name": "",
-      "default_value": "0",
+      "default_value": "",
       "rows": 0,
       "min_length": 0,
       "max_length": 4,
@@ -14883,12 +14890,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01909",
+    "pk": "01911",
     "fields": {
       "form_id": "019",
       "type_id": "03N",
       "status_id": "001",
-      "order_by": "09",
+      "order_by": "11",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14922,12 +14929,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01910",
+    "pk": "01912",
     "fields": {
       "form_id": "019",
       "type_id": "028",
       "status_id": "001",
-      "order_by": "10",
+      "order_by": "12",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14957,6 +14964,84 @@
       "internal_comment": "",
       "created_date": "2026-10-11 00:00+0000",
       "last_updated": "2026-10-11 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.FormField",
+    "pk": "01910",
+    "fields": {
+      "form_id": "019",
+      "type_id": "03N",
+      "status_id": "002",
+      "order_by": "10",
+      "custom_flag": "N",
+      "control_type": "",
+      "tab_name": "Detail",
+      "label": "Room Guests",
+      "name": "reservation_room_guests",
+      "mapping_name": "",
+      "default_value": "",
+      "rows": 0,
+      "min_length": 0,
+      "max_length": 4,
+      "data_source_key": "",
+      "data_source_application": "",
+      "data_source_model_name": "",
+      "data_source_filter": "",
+      "data_source_filter_effective_status": "",
+      "data_source_order": "",
+      "display_value": "",
+      "data_source_fields": "",
+      "data_source_fstring": "",
+      "data_source_key_field": "",
+      "data_source_allow_create_flag": "#",
+      "data_source_form_id": "000",
+      "disabled_create": false,
+      "disabled_update": false,
+      "required_flag": "N",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-11-27 00:00+0000",
+      "last_updated": "2026-11-27 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.FormField",
+    "pk": "01903",
+    "fields": {
+      "form_id": "019",
+      "type_id": "028",
+      "status_id": "001",
+      "order_by": "03",
+      "custom_flag": "N",
+      "control_type": "",
+      "tab_name": "Detail",
+      "label": "Currency",
+      "name": "currency_id",
+      "mapping_name": "",
+      "default_value": "",
+      "rows": 0,
+      "min_length": 0,
+      "max_length": 0,
+      "data_source_key": "",
+      "data_source_application": "base",
+      "data_source_model_name": "ClientCurrency",
+      "data_source_filter": "{ \"status_id\": \"001\", \"client_id\": \"form_instance.client_id\"}",
+      "data_source_filter_effective_status": "",
+      "data_source_order": "",
+      "display_value": "currency__description",
+      "data_source_fields": "currency__description",
+      "data_source_fstring": "",
+      "data_source_key_field": "currency_id",
+      "data_source_allow_create_flag": "#",
+      "data_source_form_id": "000",
+      "disabled_create": true,
+      "disabled_update": false,
+      "required_flag": "Y",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-11-30 00:00+0000",
+      "last_updated": "2026-11-30 00:00+0000"  
     }
   }
 ,  {

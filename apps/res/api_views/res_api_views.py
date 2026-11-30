@@ -1,3 +1,4 @@
+from apps.static.utilities.client_utilities import get_client_extension
 from core.api_views.core_api import CoreAPIView, AuthorizedAPIView
 from core.api_views.table_api_views import AuthorizedTableAPIView
 from apps.static.models import Hotel, Currency
@@ -77,13 +78,13 @@ class ResCoreAPIView(CoreAPIView):
 
     def load_lookups(self):
         super().load_lookups()
-
+        self.client_extension = get_client_extension(self.client_id)
         self.add_lookup(
             lookup_name='client_currency',
             param_name='currencyId',
             label='Client Currency',
             options=self.get_client_currency_lookup(),
-            selected_id=self.hotel_extension.currency.currency_id
+            selected_id=self.client_extension.client.default_currency_id if self.client_extension else None,
         )
 
     def get_client_currency_lookup(self, type_id=None):
@@ -92,6 +93,7 @@ class ResCoreAPIView(CoreAPIView):
             client_currencies__status_id=status_constants.ACTIVE
         ).values(
             'description',
+            'code',
             id=F('currency_id')
         )
         return currencies

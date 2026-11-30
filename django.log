@@ -78,3 +78,776 @@
 [2026-11-05 09:08:38,756] INFO core.services.log_service: Request completed
 [2026-11-05 09:13:23,369] INFO core.services.log_service: Request completed
 [2026-11-05 09:16:19,538] INFO core.services.log_service: Request completed
+[2026-11-25 15:50:16,849] INFO core.services.log_service: Request completed
+[2026-11-25 15:50:17,075] INFO core.services.log_service: Request completed
+[2026-11-25 15:50:17,116] INFO core.services.log_service: Request completed
+[2026-11-25 15:50:20,898] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:34,946] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:35,076] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:38,639] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:38,645] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:38,785] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:42,416] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:46,246] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:46,382] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:49,143] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:51,369] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:51,538] INFO core.services.log_service: Request completed
+[2026-11-25 15:53:57,300] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:00,118] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:00,256] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:04,624] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:04,864] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:04,978] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:11,457] INFO core.services.log_service: Request completed
+[2026-11-25 15:54:23,986] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:01,682] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:01,965] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:09,259] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:13,483] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:20,065] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:23,878] INFO core.services.log_service: Request completed
+[2026-11-25 15:55:23,902] WARNING django.request: Bad Request: /api/v1/grid/grid019
+[2026-11-25 15:56:00,986] INFO core.services.log_service: Request completed
+[2026-11-25 15:56:05,328] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:30,891] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:38,966] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:42,439] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:51,269] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:55,039] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:55,178] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:57,603] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:59,231] INFO core.services.log_service: Request completed
+[2026-11-25 15:58:59,529] INFO core.services.log_service: Request completed
+[2026-11-25 15:59:38,557] INFO core.services.log_service: Request completed
+[2026-11-25 16:07:45,945] INFO core.services.log_service: Request completed
+[2026-11-25 16:07:46,161] INFO core.services.log_service: Request completed
+[2026-11-25 16:07:46,181] INFO core.services.log_service: Request completed
+[2026-11-25 16:07:46,451] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:09,206] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:29,162] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:41,308] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:43,113] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:45,143] INFO core.services.log_service: Request completed
+[2026-11-25 16:08:45,316] INFO core.services.log_service: Request completed
+[2026-11-25 16:09:06,403] INFO core.services.log_service: Request completed
+[2026-11-25 16:10:47,038] INFO core.services.log_service: Request completed
+[2026-11-25 19:14:34,281] INFO core.services.log_service: Request completed
+[2026-11-25 19:14:34,313] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-25 19:14:34,334] INFO core.services.log_service: Request completed
+[2026-11-25 19:19:30,729] INFO core.services.log_service: Request completed
+[2026-11-25 19:19:30,760] INFO core.services.log_service: Request completed
+[2026-11-25 19:19:30,771] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-25 19:22:11,690] INFO core.services.log_service: Request completed
+[2026-11-25 19:22:11,721] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-25 19:22:11,747] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:30,070] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:30,115] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-26 06:53:30,145] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:32,168] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:45,761] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:45,930] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:45,984] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:48,394] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:53,059] INFO core.services.log_service: Request completed
+[2026-11-26 06:53:53,248] INFO core.services.log_service: Request completed
+[2026-11-26 06:54:10,366] INFO core.services.log_service: Request completed
+[2026-11-26 06:54:13,873] INFO core.services.log_service: Request completed
+[2026-11-26 06:54:14,065] INFO core.services.log_service: Request completed
+[2026-11-26 07:01:06,667] INFO core.services.log_service: Request completed
+[2026-11-26 07:01:09,318] INFO core.services.log_service: Request completed
+[2026-11-26 07:01:09,480] INFO core.services.log_service: Request completed
+[2026-11-26 07:04:11,824] INFO core.services.log_service: Request completed
+[2026-11-26 07:04:13,710] INFO core.services.log_service: Request completed
+[2026-11-26 07:04:13,921] INFO core.services.log_service: Request completed
+[2026-11-26 07:05:06,784] INFO core.services.log_service: Request completed
+[2026-11-26 07:05:08,328] INFO core.services.log_service: Request completed
+[2026-11-26 07:05:08,518] INFO core.services.log_service: Request completed
+[2026-11-26 07:10:16,796] INFO core.services.log_service: Request completed
+[2026-11-26 07:10:18,824] INFO core.services.log_service: Request completed
+[2026-11-26 07:10:19,004] INFO core.services.log_service: Request completed
+[2026-11-26 07:10:56,463] INFO core.services.log_service: Request completed
+[2026-11-26 07:10:56,498] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-26 07:11:27,545] INFO core.services.log_service: Request completed
+[2026-11-26 07:13:50,495] INFO core.services.log_service: Request completed
+[2026-11-26 07:13:52,119] INFO core.services.log_service: Request completed
+[2026-11-26 07:13:52,327] INFO core.services.log_service: Request completed
+[2026-11-26 07:15:19,219] INFO core.services.log_service: Request completed
+[2026-11-26 07:16:16,562] INFO core.services.log_service: Request completed
+[2026-11-26 07:16:27,189] INFO core.services.log_service: Request completed
+[2026-11-26 07:16:28,971] INFO core.services.log_service: Request completed
+[2026-11-26 07:16:29,159] INFO core.services.log_service: Request completed
+[2026-11-27 08:46:44,361] INFO core.services.log_service: Request completed
+[2026-11-27 08:46:44,610] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 08:46:44,701] INFO core.services.log_service: Request completed
+[2026-11-27 08:46:45,809] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:27,826] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:28,016] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:28,036] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:29,150] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:42,521] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:42,657] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:44,922] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:46,928] INFO core.services.log_service: Request completed
+[2026-11-27 09:09:52,145] INFO core.services.log_service: Request completed
+[2026-11-27 09:11:51,401] INFO core.services.log_service: Request completed
+[2026-11-27 09:11:51,567] INFO core.services.log_service: Request completed
+[2026-11-27 09:11:51,590] INFO core.services.log_service: Request completed
+[2026-11-27 09:11:51,859] INFO core.services.log_service: Request completed
+[2026-11-27 09:12:41,423] INFO core.services.log_service: Request completed
+[2026-11-27 09:12:43,459] INFO core.services.log_service: Request completed
+[2026-11-27 09:14:29,422] INFO core.services.log_service: Request completed
+[2026-11-27 09:15:01,204] INFO core.services.log_service: Request completed
+[2026-11-27 09:15:01,373] INFO core.services.log_service: Request completed
+[2026-11-27 09:19:47,289] INFO core.services.log_service: Request completed
+[2026-11-27 09:19:47,456] INFO core.services.log_service: Request completed
+[2026-11-27 09:19:53,088] INFO core.services.log_service: Request completed
+[2026-11-27 09:19:53,403] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:12,825] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:14,914] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:20,808] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:21,004] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:53,058] INFO core.services.log_service: Request completed
+[2026-11-27 09:22:53,081] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 09:23:20,270] INFO core.services.log_service: Request completed
+[2026-11-27 12:36:23,924] INFO core.services.log_service: Request completed
+[2026-11-27 12:36:23,970] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 12:36:23,989] INFO core.services.log_service: Request completed
+[2026-11-27 12:40:25,395] INFO core.services.log_service: Request completed
+[2026-11-27 12:40:25,434] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 12:40:25,454] INFO core.services.log_service: Request completed
+[2026-11-27 12:44:23,549] INFO core.services.log_service: Request completed
+[2026-11-27 12:44:23,587] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 12:44:23,603] INFO core.services.log_service: Request completed
+[2026-11-27 15:05:46,332] INFO core.services.log_service: Request completed
+[2026-11-27 15:05:46,361] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 15:05:54,840] INFO core.services.log_service: Request completed
+[2026-11-27 15:05:54,891] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 15:05:54,911] INFO core.services.log_service: Request completed
+[2026-11-27 15:05:58,344] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:38,356] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:38,567] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:38,599] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:40,307] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:41,860] INFO core.services.log_service: Request completed
+[2026-11-27 15:06:42,064] INFO core.services.log_service: Request completed
+[2026-11-27 15:07:16,682] INFO core.services.log_service: Request completed
+[2026-11-27 15:08:33,027] INFO core.services.log_service: Request completed
+[2026-11-27 15:18:40,526] INFO core.services.log_service: Request completed
+[2026-11-27 15:25:40,333] INFO core.services.log_service: Request completed
+[2026-11-27 16:18:32,410] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:13,819] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:16,390] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:16,523] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:19,286] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:29,543] INFO core.services.log_service: Request completed
+[2026-11-27 16:19:29,769] INFO core.services.log_service: Request completed
+[2026-11-27 16:32:10,254] INFO core.services.log_service: Request completed
+[2026-11-27 16:32:10,446] INFO core.services.log_service: Request completed
+[2026-11-27 16:32:10,446] INFO core.services.log_service: Request completed
+[2026-11-27 16:32:10,853] INFO core.services.log_service: Request completed
+[2026-11-27 16:35:08,912] INFO core.services.log_service: Request completed
+[2026-11-27 16:38:34,731] INFO core.services.log_service: Request completed
+[2026-11-27 16:41:48,553] INFO core.services.log_service: Request completed
+[2026-11-27 16:43:08,795] INFO core.services.log_service: Request completed
+[2026-11-27 16:46:24,137] INFO core.services.log_service: Request completed
+[2026-11-27 16:46:25,761] INFO core.services.log_service: Request completed
+[2026-11-27 16:46:27,500] INFO core.services.log_service: Request completed
+[2026-11-27 16:46:27,706] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:25,798] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:25,972] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:26,000] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:26,608] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:44,821] INFO core.services.log_service: Request completed
+[2026-11-27 16:49:59,127] INFO core.services.log_service: Request completed
+[2026-11-27 16:52:05,609] INFO core.services.log_service: Request completed
+[2026-11-27 16:52:05,722] INFO core.services.log_service: Request completed
+[2026-11-27 16:52:05,755] INFO core.services.log_service: Request completed
+[2026-11-27 16:52:06,124] INFO core.services.log_service: Request completed
+[2026-11-27 16:54:04,470] INFO core.services.log_service: Request completed
+[2026-11-27 16:55:43,123] INFO core.services.log_service: Request completed
+[2026-11-27 16:55:43,307] INFO core.services.log_service: Request completed
+[2026-11-27 16:55:43,349] INFO core.services.log_service: Request completed
+[2026-11-27 16:55:43,800] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:06,148] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:15,321] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:18,673] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:20,647] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:22,308] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:22,495] INFO core.services.log_service: Request completed
+[2026-11-27 16:58:34,529] INFO core.services.log_service: Request completed
+[2026-11-27 20:18:34,151] INFO core.services.log_service: Request completed
+[2026-11-27 20:18:34,211] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 20:18:34,252] INFO core.services.log_service: Request completed
+[2026-11-27 20:21:12,373] INFO core.services.log_service: Request completed
+[2026-11-27 20:21:12,411] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-27 20:21:12,451] INFO core.services.log_service: Request completed
+[2026-11-28 11:51:47,857] INFO core.services.log_service: Request completed
+[2026-11-28 11:51:47,903] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-28 11:51:47,949] INFO core.services.log_service: Request completed
+[2026-11-28 11:53:26,978] INFO core.services.log_service: Request completed
+[2026-11-28 11:53:27,043] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-28 11:53:27,044] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:05,679] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:17,291] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:17,485] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:17,519] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:20,381] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:23,893] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:24,151] INFO core.services.log_service: Request completed
+[2026-11-28 11:54:34,131] INFO core.services.log_service: Request completed
+[2026-11-28 12:06:46,277] INFO core.services.log_service: Request completed
+[2026-11-28 12:10:47,293] INFO core.services.log_service: Request completed
+[2026-11-28 12:10:48,530] INFO core.services.log_service: Request completed
+[2026-11-28 12:10:48,720] INFO core.services.log_service: Request completed
+[2026-11-28 12:10:54,511] INFO core.services.log_service: Request completed
+[2026-11-28 12:25:56,839] INFO core.services.log_service: Request completed
+[2026-11-28 12:25:57,045] INFO core.services.log_service: Request completed
+[2026-11-28 12:25:57,107] INFO core.services.log_service: Request completed
+[2026-11-28 12:25:57,354] INFO core.services.log_service: Request completed
+[2026-11-28 12:26:03,922] INFO core.services.log_service: Request completed
+[2026-11-28 13:40:46,354] INFO core.services.log_service: Request completed
+[2026-11-28 13:40:46,397] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-28 13:40:46,428] INFO core.services.log_service: Request completed
+[2026-11-28 13:40:48,925] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:01,180] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:01,328] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:01,368] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:03,003] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:05,145] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:05,344] INFO core.services.log_service: Request completed
+[2026-11-28 13:41:11,134] INFO core.services.log_service: Request completed
+[2026-11-28 13:47:34,946] INFO core.services.log_service: Request completed
+[2026-11-28 13:47:35,135] INFO core.services.log_service: Request completed
+[2026-11-28 13:47:35,166] INFO core.services.log_service: Request completed
+[2026-11-28 13:47:35,553] INFO core.services.log_service: Request completed
+[2026-11-28 13:47:42,664] INFO core.services.log_service: Request completed
+[2026-11-28 19:31:32,582] INFO core.services.log_service: Request completed
+[2026-11-28 19:31:32,666] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-28 19:31:32,715] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:29,192] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:29,241] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-29 07:24:29,274] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:31,406] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:43,851] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:44,038] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:44,063] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:45,920] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:47,507] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:47,764] INFO core.services.log_service: Request completed
+[2026-11-29 07:24:57,324] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:01,400] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:01,552] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:07,092] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:14,578] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:14,966] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:15,134] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:22,130] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:25,175] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:25,320] INFO core.services.log_service: Request completed
+[2026-11-29 07:25:30,721] INFO core.services.log_service: Request completed
+[2026-11-29 07:26:27,759] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:03,311] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:03,615] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:09,033] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:11,136] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:11,166] WARNING django.request: Bad Request: /api/v1/grid/grid019
+[2026-11-29 07:27:34,536] INFO core.services.log_service: Request completed
+[2026-11-29 07:27:37,842] INFO core.services.log_service: Request completed
+[2026-11-29 07:28:46,895] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:10,103] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:14,581] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:14,725] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:18,071] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:20,183] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:20,481] INFO core.services.log_service: Request completed
+[2026-11-29 07:29:42,673] INFO core.services.log_service: Request completed
+[2026-11-29 07:30:30,454] INFO core.services.log_service: Request completed
+[2026-11-29 07:30:40,591] INFO core.services.log_service: Request completed
+[2026-11-29 07:31:09,261] INFO core.services.log_service: Request completed
+[2026-11-29 07:31:43,627] INFO core.services.log_service: Request completed
+[2026-11-29 07:31:49,762] INFO core.services.log_service: Request completed
+[2026-11-29 07:40:53,618] INFO core.services.log_service: Request completed
+[2026-11-29 07:41:08,239] INFO core.services.log_service: Request completed
+[2026-11-29 07:41:40,305] INFO core.services.log_service: Request completed
+[2026-11-29 07:41:43,293] INFO core.services.log_service: Request completed
+[2026-11-29 07:41:43,448] INFO core.services.log_service: Request completed
+[2026-11-29 07:41:49,062] INFO core.services.log_service: Request completed
+[2026-11-29 07:48:04,647] INFO core.services.log_service: Request completed
+[2026-11-29 07:48:04,926] INFO core.services.log_service: Request completed
+[2026-11-29 07:48:04,983] INFO core.services.log_service: Request completed
+[2026-11-29 07:48:05,272] INFO core.services.log_service: Request completed
+[2026-11-29 07:48:11,662] INFO core.services.log_service: Request completed
+[2026-11-29 07:52:52,083] INFO core.services.log_service: Request completed
+[2026-11-29 07:52:55,300] INFO core.services.log_service: Request completed
+[2026-11-29 07:52:57,238] INFO core.services.log_service: Request completed
+[2026-11-29 07:52:57,452] INFO core.services.log_service: Request completed
+[2026-11-29 07:53:02,138] INFO core.services.log_service: Request completed
+[2026-11-29 08:06:23,918] INFO core.services.log_service: Request completed
+[2026-11-29 08:06:24,033] INFO core.services.log_service: Request completed
+[2026-11-29 08:06:24,092] INFO core.services.log_service: Request completed
+[2026-11-29 08:06:24,304] INFO core.services.log_service: Request completed
+[2026-11-29 08:07:46,592] INFO core.services.log_service: Request completed
+[2026-11-29 08:09:21,913] INFO core.services.log_service: Request completed
+[2026-11-29 08:09:22,065] INFO core.services.log_service: Request completed
+[2026-11-29 08:09:22,115] INFO core.services.log_service: Request completed
+[2026-11-29 08:09:22,301] INFO core.services.log_service: Request completed
+[2026-11-29 08:09:27,466] INFO core.services.log_service: Request completed
+[2026-11-29 08:10:40,515] INFO core.services.log_service: Request completed
+[2026-11-29 08:10:42,268] INFO core.services.log_service: Request completed
+[2026-11-29 08:10:43,713] INFO core.services.log_service: Request completed
+[2026-11-29 08:10:43,886] INFO core.services.log_service: Request completed
+[2026-11-29 08:10:48,159] INFO core.services.log_service: Request completed
+[2026-11-29 08:14:51,664] INFO core.services.log_service: Request completed
+[2026-11-29 08:29:12,950] INFO core.services.log_service: Request completed
+[2026-11-29 08:29:13,076] INFO core.services.log_service: Request completed
+[2026-11-29 08:29:13,128] INFO core.services.log_service: Request completed
+[2026-11-29 08:29:13,294] INFO core.services.log_service: Request completed
+[2026-11-29 08:29:18,739] INFO core.services.log_service: Request completed
+[2026-11-29 08:42:23,349] INFO core.services.log_service: Request completed
+[2026-11-29 08:42:23,466] INFO core.services.log_service: Request completed
+[2026-11-29 08:42:23,512] INFO core.services.log_service: Request completed
+[2026-11-29 08:42:23,690] INFO core.services.log_service: Request completed
+[2026-11-29 08:42:29,603] INFO core.services.log_service: Request completed
+[2026-11-29 08:50:43,884] INFO core.services.log_service: Request completed
+[2026-11-29 08:50:44,014] INFO core.services.log_service: Request completed
+[2026-11-29 08:50:44,031] INFO core.services.log_service: Request completed
+[2026-11-29 08:50:44,253] INFO core.services.log_service: Request completed
+[2026-11-29 08:50:49,996] INFO core.services.log_service: Request completed
+[2026-11-29 09:09:06,032] INFO core.services.log_service: Request completed
+[2026-11-29 09:09:17,646] INFO core.services.log_service: Request completed
+[2026-11-29 09:09:19,114] INFO core.services.log_service: Request completed
+[2026-11-29 09:10:02,191] INFO core.services.log_service: Request completed
+[2026-11-29 09:10:02,354] INFO core.services.log_service: Request completed
+[2026-11-29 09:10:07,553] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:41,004] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:41,004] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:41,031] WARNING django.request: Unauthorized: /api/v1/public/table/static/menu/
+[2026-11-29 09:58:41,054] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-29 09:58:41,082] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:41,106] WARNING django.request: Unauthorized: /api/v1/public/table/static/menu/
+[2026-11-29 09:58:51,023] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:55,483] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:55,589] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:55,723] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:55,727] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:57,285] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:59,105] INFO core.services.log_service: Request completed
+[2026-11-29 09:58:59,296] INFO core.services.log_service: Request completed
+[2026-11-29 09:59:03,817] INFO core.services.log_service: Request completed
+[2026-11-29 10:03:02,747] INFO core.services.log_service: Request completed
+[2026-11-29 10:03:04,511] INFO core.services.log_service: Request completed
+[2026-11-29 10:03:04,685] INFO core.services.log_service: Request completed
+[2026-11-29 10:03:09,626] INFO core.services.log_service: Request completed
+[2026-11-29 10:04:25,354] INFO core.services.log_service: Request completed
+[2026-11-29 17:45:13,394] INFO core.services.log_service: Request completed
+[2026-11-29 17:45:15,261] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-29 17:45:15,561] INFO core.services.log_service: Request completed
+[2026-11-30 06:39:35,039] INFO core.services.log_service: Request completed
+[2026-11-30 06:39:35,082] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-30 06:39:43,871] INFO core.services.log_service: Request completed
+[2026-11-30 06:41:55,170] INFO core.services.log_service: Request completed
+[2026-11-30 06:41:55,403] INFO core.services.log_service: Request completed
+[2026-11-30 06:41:55,428] INFO core.services.log_service: Request completed
+[2026-11-30 06:42:14,889] INFO core.services.log_service: Request completed
+[2026-11-30 06:42:49,304] INFO core.services.log_service: Request completed
+[2026-11-30 06:42:56,699] INFO core.services.log_service: Request completed
+[2026-11-30 06:42:56,867] INFO core.services.log_service: Request completed
+[2026-11-30 06:43:20,585] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:18,860] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:21,120] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:21,395] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:30,797] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:33,552] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:33,691] INFO core.services.log_service: Request completed
+[2026-11-30 06:45:44,389] INFO core.services.log_service: Request completed
+[2026-11-30 06:46:59,818] INFO core.services.log_service: Request completed
+[2026-11-30 06:47:06,574] INFO core.services.log_service: Request completed
+[2026-11-30 06:47:12,676] INFO core.services.log_service: Request completed
+[2026-11-30 06:47:15,234] INFO core.services.log_service: Request completed
+[2026-11-30 06:57:48,678] INFO core.services.log_service: Request completed
+[2026-11-30 06:57:53,860] INFO core.services.log_service: Request completed
+[2026-11-30 06:57:53,984] INFO core.services.log_service: Request completed
+[2026-11-30 06:57:58,136] INFO core.services.log_service: Request completed
+[2026-11-30 06:58:15,838] INFO core.services.log_service: Request completed
+[2026-11-30 06:58:16,075] INFO core.services.log_service: Request completed
+[2026-11-30 06:58:28,109] INFO core.services.log_service: Request completed
+[2026-11-30 07:19:32,905] INFO core.services.log_service: Request completed
+[2026-11-30 07:19:32,928] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-30 07:20:59,561] INFO core.services.log_service: Request completed
+[2026-11-30 07:24:13,552] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:04,822] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:09,254] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:09,382] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:11,431] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:14,309] INFO core.services.log_service: Request completed
+[2026-11-30 07:25:14,528] INFO core.services.log_service: Request completed
+[2026-11-30 07:27:34,341] INFO core.services.log_service: Request completed
+[2026-11-30 07:30:52,753] INFO core.services.log_service: Request completed
+[2026-11-30 07:32:28,583] INFO core.services.log_service: Request completed
+[2026-11-30 07:36:50,531] INFO core.services.log_service: Request completed
+[2026-11-30 08:05:21,951] INFO core.services.log_service: Request completed
+[2026-11-30 08:30:54,689] ERROR django.request: Internal Server Error: /api/v1/form/019
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 948, in get_or_create
+    return self.get(**kwargs), False
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 649, in get
+    raise self.model.DoesNotExist(
+apps.res.models.ClientExtension.DoesNotExist: ClientExtension matching query does not exist.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:30:54.140888+00, 2026-11-30 13:30:54.140888+00, null, 99, 001, 000).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\generic\base.py", line 98, in view
+    self = cls(**initkwargs)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\res\api\forms\form_019.py", line 18, in __init__
+    self.client_extension: Optional[ClientExtension] = get_client_extension(self.client_id)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\static\utilities\client_utilities.py", line 9, in get_client_extension
+    client_extension, _ = ClientExtension.objects.get_or_create(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 955, in get_or_create
+    return self.create(**params), True
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Projects2\anova_api\core\models.py", line 29, in save
+    super(BaseModel, self).save(*args, **kwargs)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 892, in save
+    self.save_base(
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 998, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1161, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1202, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\sql\compiler.py", line 1836, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:30:54.140888+00, 2026-11-30 13:30:54.140888+00, null, 99, 001, 000).
+
+[2026-11-30 08:32:29,113] ERROR django.request: Internal Server Error: /api/v1/form/019
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 948, in get_or_create
+    return self.get(**kwargs), False
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 649, in get
+    raise self.model.DoesNotExist(
+apps.res.models.ClientExtension.DoesNotExist: ClientExtension matching query does not exist.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:32:28.737529+00, 2026-11-30 13:32:28.737529+00, null, 99, 001, 000).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\generic\base.py", line 98, in view
+    self = cls(**initkwargs)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\res\api\forms\form_019.py", line 18, in __init__
+    self.client_extension: Optional[ClientExtension] = get_client_extension(self.client_id)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\static\utilities\client_utilities.py", line 9, in get_client_extension
+    client_extension, _ = ClientExtension.objects.get_or_create(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 955, in get_or_create
+    return self.create(**params), True
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Projects2\anova_api\core\models.py", line 29, in save
+    super(BaseModel, self).save(*args, **kwargs)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 892, in save
+    self.save_base(
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 998, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1161, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1202, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\sql\compiler.py", line 1836, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:32:28.737529+00, 2026-11-30 13:32:28.737529+00, null, 99, 001, 000).
+
+[2026-11-30 08:33:18,366] ERROR django.request: Internal Server Error: /api/v1/form/019
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 948, in get_or_create
+    return self.get(**kwargs), False
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 649, in get
+    raise self.model.DoesNotExist(
+apps.res.models.ClientExtension.DoesNotExist: ClientExtension matching query does not exist.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:33:18.032082+00, 2026-11-30 13:33:18.032082+00, null, 99, 001, 000).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\views\generic\base.py", line 98, in view
+    self = cls(**initkwargs)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\res\api\forms\form_019.py", line 18, in __init__
+    self.client_extension: Optional[ClientExtension] = get_client_extension(self.client_id)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects2\anova_api\apps\static\utilities\client_utilities.py", line 9, in get_client_extension
+    client_extension, _ = ClientExtension.objects.get_or_create(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 955, in get_or_create
+    return self.create(**params), True
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 679, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Projects2\anova_api\core\models.py", line 29, in save
+    super(BaseModel, self).save(*args, **kwargs)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 892, in save
+    self.save_base(
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 998, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1161, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\base.py", line 1202, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\query.py", line 1847, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\models\sql\compiler.py", line 1836, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\jburk\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: null value in column "client_id" of relation "res_client_extension" violates not-null constraint
+DETAIL:  Failing row contains (0005, N, , 2026-11-30 13:33:18.032082+00, 2026-11-30 13:33:18.032082+00, null, 99, 001, 000).
+
+[2026-11-30 08:38:19,495] INFO core.services.log_service: Request completed
+[2026-11-30 08:38:51,645] INFO core.services.log_service: Request completed
+[2026-11-30 08:39:00,431] INFO core.services.log_service: Request completed
+[2026-11-30 08:41:10,172] INFO core.services.log_service: Request completed
+[2026-11-30 08:41:10,274] INFO core.services.log_service: Request completed
+[2026-11-30 08:41:20,169] INFO core.services.log_service: Request completed
+[2026-11-30 08:41:20,469] INFO core.services.log_service: Request completed
+[2026-11-30 08:41:58,134] INFO core.services.log_service: Request completed
+[2026-11-30 08:42:05,372] INFO core.services.log_service: Request completed
+[2026-11-30 08:42:11,797] INFO core.services.log_service: Request completed
+[2026-11-30 08:50:10,490] INFO core.services.log_service: Request completed
+[2026-11-30 08:50:24,826] INFO core.services.log_service: Request completed
+[2026-11-30 08:50:25,031] INFO core.services.log_service: Request completed
+[2026-11-30 08:53:05,886] INFO core.services.log_service: Request completed
+[2026-11-30 08:53:28,307] INFO core.services.log_service: Request completed
+[2026-11-30 08:53:28,503] INFO core.services.log_service: Request completed
+[2026-11-30 08:54:05,122] INFO core.services.log_service: Request completed
+[2026-11-30 08:54:05,143] ERROR django.request: Internal Server Error: /api/v1/form/019
+[2026-11-30 08:54:42,217] INFO core.services.log_service: Request completed
+[2026-11-30 09:08:40,710] INFO core.services.log_service: Request completed
+[2026-11-30 09:13:00,389] INFO core.services.log_service: Request completed
+[2026-11-30 09:17:46,924] INFO core.services.log_service: Request completed
+[2026-11-30 09:17:50,071] INFO core.services.log_service: Request completed
+[2026-11-30 09:17:50,320] INFO core.services.log_service: Request completed
+[2026-11-30 09:17:56,055] INFO core.services.log_service: Request completed
+[2026-11-30 09:19:49,156] INFO core.services.log_service: Request completed
+[2026-11-30 09:19:51,123] INFO core.services.log_service: Request completed
+[2026-11-30 09:19:51,336] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:28,003] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:28,177] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:28,238] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:28,491] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:55,534] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:57,746] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:59,345] INFO core.services.log_service: Request completed
+[2026-11-30 09:25:59,557] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:35,187] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:36,900] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:37,111] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:55,670] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:55,671] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:55,682] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:55,690] INFO core.services.log_service: Request completed
+[2026-11-30 09:26:55,693] INFO core.services.log_service: Request completed
+[2026-11-30 09:27:58,707] INFO core.services.log_service: Request completed
+[2026-11-30 09:27:58,860] INFO core.services.log_service: Request completed
+[2026-11-30 09:27:58,886] INFO core.services.log_service: Request completed
+[2026-11-30 09:27:59,160] INFO core.services.log_service: Request completed
+[2026-11-30 09:28:04,089] INFO core.services.log_service: Request completed
+[2026-11-30 09:31:32,976] INFO core.services.log_service: Request completed
+[2026-11-30 09:31:33,143] INFO core.services.log_service: Request completed
+[2026-11-30 09:31:33,167] INFO core.services.log_service: Request completed
+[2026-11-30 09:31:33,433] INFO core.services.log_service: Request completed
+[2026-11-30 09:31:42,409] INFO core.services.log_service: Request completed
+[2026-11-30 09:34:00,104] INFO core.services.log_service: Request completed
+[2026-11-30 09:34:00,270] INFO core.services.log_service: Request completed
+[2026-11-30 09:34:00,293] INFO core.services.log_service: Request completed
+[2026-11-30 09:34:00,504] INFO core.services.log_service: Request completed
+[2026-11-30 09:34:05,519] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:22,361] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:22,503] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:22,552] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:23,075] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:59,356] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:59,497] INFO core.services.log_service: Request completed
+[2026-11-30 09:35:59,552] INFO core.services.log_service: Request completed
+[2026-11-30 09:36:00,171] INFO core.services.log_service: Request completed
+[2026-11-30 09:36:07,404] INFO core.services.log_service: Request completed
+[2026-11-30 09:38:57,177] INFO core.services.log_service: Request completed
+[2026-11-30 09:38:57,346] INFO core.services.log_service: Request completed
+[2026-11-30 09:38:57,410] INFO core.services.log_service: Request completed
+[2026-11-30 09:38:57,950] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:04,762] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:51,674] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:51,868] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:51,957] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:52,233] INFO core.services.log_service: Request completed
+[2026-11-30 09:39:58,839] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:33,914] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:34,123] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:34,194] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:34,635] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:41,971] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:55,606] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:55,767] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:55,767] INFO core.services.log_service: Request completed
+[2026-11-30 09:46:56,011] INFO core.services.log_service: Request completed
+[2026-11-30 09:47:01,434] INFO core.services.log_service: Request completed
+[2026-11-30 09:50:11,035] INFO core.services.log_service: Request completed
+[2026-11-30 09:53:57,413] INFO core.services.log_service: Request completed
+[2026-11-30 09:53:57,646] INFO core.services.log_service: Request completed
+[2026-11-30 09:53:57,681] INFO core.services.log_service: Request completed
+[2026-11-30 09:53:58,052] INFO core.services.log_service: Request completed
+[2026-11-30 09:54:08,812] INFO core.services.log_service: Request completed
+[2026-11-30 09:56:07,419] INFO core.services.log_service: Request completed
+[2026-11-30 09:59:16,867] INFO core.services.log_service: Request completed
+[2026-11-30 09:59:17,061] INFO core.services.log_service: Request completed
+[2026-11-30 09:59:17,105] INFO core.services.log_service: Request completed
+[2026-11-30 09:59:17,608] INFO core.services.log_service: Request completed
+[2026-11-30 09:59:23,306] INFO core.services.log_service: Request completed

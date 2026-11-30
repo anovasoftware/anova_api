@@ -3,7 +3,7 @@ from rest_framework.response import Response
 from rest_framework.generics import GenericAPIView
 
 from apps.base.utilities.hotel_utilities import get_hotel_extension
-from apps.res.models import HotelExtension
+from apps.res.models import HotelExtension, ClientExtension
 from apps.static.models import Process, Hotel, Type
 from constants import constants, status_constants, role_constants, type_constants, currency_constants
 from constants import hotel_constants
@@ -214,6 +214,7 @@ class CoreAPIView(GenericAPIView):
         self.hotel_id = None
         self.hotel: Optional[Hotel] = None
         self.hotel_extension: Optional[HotelExtension] = None
+        self.client_extension: Optional[ClientExtension] = None
         self.role_id = None
         self.type_id = None
         self.lookups = {}
@@ -404,6 +405,7 @@ class CoreAPIView(GenericAPIView):
                 # self.params['hotel'] = self.hotel
                 self.params['clientId'] = self.hotel.client_id
                 self.hotel_extension = get_hotel_extension(self.hotel_id)
+                # self.client_extension = get_client_extension(self.client_id)
 
             else:
                 self.add_message('hotel not found', http_status_id=status_constants.HTTP_NOT_FOUND)
