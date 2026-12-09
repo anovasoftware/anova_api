@@ -97,6 +97,7 @@ class FormAPIView(CoreAPIView):
             self.add_message(f'form_id is not defined.', http_status_id=status_constants.HTTP_OK)
         else:
             super().load_request(request, *args, **kwargs)
+            self.action = 'create' if self.record_id == 'new' else self.action
 
     def load_models(self, request):
         super().load_models(request)

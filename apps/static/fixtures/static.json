@@ -14344,12 +14344,12 @@
   }
 ,  {
     "model": "static.FormField",
-    "pk": "01802",
+    "pk": "01803",
     "fields": {
       "form_id": "018",
       "type_id": "028",
       "status_id": "001",
-      "order_by": "02",
+      "order_by": "03",
       "custom_flag": "N",
       "control_type": "",
       "tab_name": "Detail",
@@ -14363,7 +14363,7 @@
       "data_source_key": "",
       "data_source_application": "base",
       "data_source_model_name": "User",
-      "data_source_filter": "{ \"userhotel__hotel_id\": \"form_instance.hotel_id\", \"userhotel__status_id\": \"001\" }",
+      "data_source_filter": "{ \"userhotels__hotel_id\": \"form_instance.hotel_id\", \"userhotels__status_id\": \"001\" }",
       "data_source_filter_effective_status": "",
       "data_source_order": "",
       "display_value": "username",
@@ -15042,6 +15042,45 @@
       "internal_comment": "",
       "created_date": "2026-11-30 00:00+0000",
       "last_updated": "2026-11-30 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.FormField",
+    "pk": "01802",
+    "fields": {
+      "form_id": "018",
+      "type_id": "028",
+      "status_id": "001",
+      "order_by": "02",
+      "custom_flag": "N",
+      "control_type": "",
+      "tab_name": "Detail",
+      "label": "Company Type",
+      "name": "type_id",
+      "mapping_name": "",
+      "default_value": "03K",
+      "rows": 0,
+      "min_length": 0,
+      "max_length": 0,
+      "data_source_key": "",
+      "data_source_application": "static",
+      "data_source_model_name": "Type",
+      "data_source_filter": "{ \"type_id\": \"03K\" }",
+      "data_source_filter_effective_status": "",
+      "data_source_order": "",
+      "display_value": "description",
+      "data_source_fields": "",
+      "data_source_fstring": "",
+      "data_source_key_field": "",
+      "data_source_allow_create_flag": "#",
+      "data_source_form_id": "000",
+      "disabled_create": true,
+      "disabled_update": true,
+      "required_flag": "N",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-12-01 00:00+0000",
+      "last_updated": "2026-12-01 00:00+0000"  
     }
   }
 ,  {
