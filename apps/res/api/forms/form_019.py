@@ -1,10 +1,11 @@
 from typing import Optional
 from anova_api import settings
 from apps.base.utilities.user_utilities import get_user_travel_agency_company
-from apps.res.models import ReservationRoom, ReservationRoomGuest
+from apps.res.models import ReservationRoom, ReservationRoomGuest, Event
 from apps.static.table_api_views.form_api_views import AuthorizedResFormAPIView
 from apps.static.utilities.client_utilities import get_client_extension
-from constants import form_constants, process_constants, company_constants, status_constants, type_constants
+from constants import form_constants, process_constants, company_constants, status_constants, type_constants, \
+    client_constants
 from collections import defaultdict
 from copy import deepcopy
 
@@ -26,20 +27,18 @@ class Form019APIView(AuthorizedResFormAPIView):
         self.client_extension = get_client_extension(self.client_id)
 
     def get_field_value(self, field):
-        if field.name == 'travel_agency_company_id':
+        test_data = RESERVATION_TEST_DATA.get(self.client_id, None)
+
+        if settings.DEBUG and test_data and field.name in test_data:
+            value = test_data[field.name]
+        elif field.name == 'travel_agency_company_id':
             company = get_user_travel_agency_company(self.user_id, self.client_id)
             if company:
                 value = company['company_id']
             else:
                 value = company_constants.NOT_APPLICABLE
         elif field.name == 'currency_id':
-            value = self.client_extension.client.default_currency_id if self.client_extension else None
-        # elif field.name == 'event_id':
-        #     value = '000089'
-
-        # to simplify testing
-        elif self.user_id == '000004' and field.name == 'contact_client_person_id':
-            value = '000009'
+            value = self.client_extension.currency_id if self.client_extension else None
         else:
             value = super().get_field_value(field)
 
@@ -202,6 +201,41 @@ class Form019APIView(AuthorizedResFormAPIView):
 
         return list(reservation_room_guests)
 
+    # def pre_post(self, request):
+    #     super().pre_post(request)
+    #
+    #     record = self.record
+    #
+    #     if 'event_id' in record:
+    #         event_id = record['event_id']
+    #         self.event = Event.objects.filter(event_id=event_id).first()
+    #
+    #         if self.event:
+    #             record['hotel_id'] = self.event.hotel_id
+    #
+    #
+    # def validate(self, request):
+    #     super().validate(request)
+    #
+    #     record = self.record
+    #
+    #     if 'hotel_id' not in record:
+    #         self.add_message('Hotel/Ship Id is required',)
+
+    def _post(self, request, *args, **kwargs):
+        # record = self.record
+        # print('hi')
+        # self.add_message('Under construction', http_status_id=status_constants.HTTP_BAD_REQUEST)
+        super()._post(request, *args, **kwargs)
+
+
+RESERVATION_TEST_DATA = {
+    client_constants.ANOVA_SEA: {
+        'contact_client_person_id':  '00000C',
+        # 'category1_id': '0008V',
+        # 'category2_id': '0008W'
+    }
+}
 
 RESERVATION_ROOMS_TEST_DATA = [
     {
@@ -211,7 +245,7 @@ RESERVATION_ROOMS_TEST_DATA = [
         'adult_count': 1,
         'child_count': 0,
         'infant_count': 0,
-        'category_id': '0008J',
+        'category_id': '0008V',
         'room_id': None,
     },
     {
@@ -221,7 +255,7 @@ RESERVATION_ROOMS_TEST_DATA = [
         'adult_count': 1,
         'child_count': 1,
         'infant_count': 0,
-        'category_id': '0008K',
+        'category_id': '0008W',
         'room_id': None,
     },
 ]

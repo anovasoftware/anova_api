@@ -331,7 +331,7 @@ class FormAPIView(CoreAPIView):
     def pre_post(self, request):
         self.record = self.request_data[0]
 
-    def _post(self, request):
+    def _post(self, request, *args, **kwargs):
         # model = self.base_model
         # self.save_record(model)
         self.save_record(cast(type[models.Model], self.base_model))

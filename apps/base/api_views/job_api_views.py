@@ -26,7 +26,7 @@ class AuthorizedJobSchedulerAPIView(AuthorizedRecordOLDAPIView):
         if self.success:
             self.job_id = self.record_id
 
-    def _post(self, request):
+    def _post(self, request, *args, **kwargs):
         scheduler_service = SchedulerService()
         scheduler_service.process(self.job_id, self.action)
         self.job_results = scheduler_service.job_results

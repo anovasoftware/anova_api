@@ -216,7 +216,7 @@ class GridColumn(BaseModel):
     order_by          = models.CharField(max_length=  2, blank=True , unique=False, primary_key=False)
     description       = models.CharField(max_length= 40, blank=True , unique=False, primary_key=False)
     description_short = models.CharField(max_length= 20, blank=True , unique=False, primary_key=False)
-    field             = models.CharField(max_length= 40, blank=True , unique=False, primary_key=False)
+    field             = models.CharField(max_length= 60, blank=True , unique=False, primary_key=False)
     label             = models.CharField(max_length= 25, blank=False, unique=False, primary_key=False, default='')
     editable          = models.BooleanField(default=False)
     format            = models.CharField(max_length= 15, blank=True , unique=False, primary_key=False, default='')

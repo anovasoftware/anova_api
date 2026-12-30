@@ -133,7 +133,7 @@
       "status_id": "00Q",
       "verification_status_id": "010",
       "person_id": "A00001",
-      "last_hotel_id": "A006",
+      "last_hotel_id": "A007",
       "grouping": "Anova",
       "code": "",
       "description": "Burke, John",
@@ -1230,6 +1230,23 @@
     }
   }
 ,  {
+    "model": "base.UserHotel",
+    "pk": "A0000D",
+    "fields": {
+      "user_id": "A00001",
+      "hotel_id": "A007",
+      "type_id": "000",
+      "status_id": "001",
+      "start_date": "2026-12-14 00:00+0000",
+      "end_date": "2099-12-31 00:00+0000",
+      "effective_status_id": "021",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-12-14 00:00+0000",
+      "last_updated": "2026-12-14 00:00+0000"  
+    }
+  }
+,  {
     "model": "base.RoleProcess",
     "pk": "A00001",
     "fields": {
@@ -1443,6 +1460,24 @@
       "internal_comment": "",
       "created_date": "2026-09-19 00:00+0000",
       "last_updated": "2026-09-19 00:00+0000"  
+    }
+  }
+,  {
+    "model": "base.RoleProcess",
+    "pk": "A0000F",
+    "fields": {
+      "role_id": "A006",
+      "process_id": "00V",
+      "type_id": "000",
+      "status_id": "001",
+      "can_create": false,
+      "can_read": true,
+      "can_update": true,
+      "can_delete": false,
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-12-14 00:00+0000",
+      "last_updated": "2026-12-14 00:00+0000"  
     }
   }
 ,  {

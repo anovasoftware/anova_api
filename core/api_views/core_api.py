@@ -602,7 +602,7 @@ class CoreAPIView(GenericAPIView):
     def pre_patch(self, request):
         pass
 
-    def _patch(self, request):
+    def _patch(self, request, *args, **kwargs):
         self.set_message('patch() not defined', http_status_id=status_constants.HTTP_INTERNAL_SERVER_ERROR)
 
     def post_patch(self, request):

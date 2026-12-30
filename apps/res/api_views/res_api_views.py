@@ -84,7 +84,8 @@ class ResCoreAPIView(CoreAPIView):
             param_name='currencyId',
             label='Client Currency',
             options=self.get_client_currency_lookup(),
-            selected_id=self.client_extension.client.default_currency_id if self.client_extension else None,
+            # selected_id=self.client_extension.client.default_currency_id if self.client_extension else None,
+            selected_id=self.client_extension.currency_id if self.client_extension else None,
         )
 
     def get_client_currency_lookup(self, type_id=None):

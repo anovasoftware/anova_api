@@ -36,19 +36,13 @@ class Form007APIView(FormUserIdxAPIView):
 
         return data_options_selected
 
-    def _post(self, request):
-        super()._post(request)
-
-        if self.success:
+    def update_hotel_access(self):
             record = self.record
             selected_hotels = record.get('selected_hotels', []) + record.get('selected_ships', [])
 
             user_hotels_to_inactivate = self.user_hotels.exclude(
                 hotel_id__in=selected_hotels,
             )
-            # user_hotels_to_inactivate = user_hotels_to_inactivate.filter(
-            #     static_flag='Y'
-            # )
             user_hotels_to_inactivate.update(
                 status_id=status_constants.INACTIVE
             )
@@ -60,3 +54,16 @@ class Form007APIView(FormUserIdxAPIView):
                         'status_id': status_constants.ACTIVE
                     }
                 )
+
+    def _post(self, request, *args, **kwargs):
+        super()._post(request, *args, **kwargs)
+
+        if self.success:
+            self.update_hotel_access()
+
+    def _patch(self, request, *args, **kwargs):
+        super()._patch(request, *args, **kwargs)
+
+        if self.success:
+            self.update_hotel_access()
+

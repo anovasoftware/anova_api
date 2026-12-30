@@ -40,19 +40,33 @@ def integer_to_char31(int_value, length):
 
 
 # def get_active_dict(model: models.Model, record0: dict, base_fields=False):
+# def get_active_dict(model: type[models.Model], record0: dict, base_fields: bool = False):
+#     record = dict()
+#
+#     for key in record0:
+#         try:
+#             field = model._meta.get_field(key)
+#             if not base_fields or key == field.column:
+#                 record[key] = record0[key]
+#         except Exception as e:
+#             continue
+#
+#     return record
 def get_active_dict(model: type[models.Model], record0: dict, base_fields: bool = False):
     record = dict()
 
     for key in record0:
         try:
             field = model._meta.get_field(key)
-            if not base_fields or key == field.column:
-                record[key] = record0[key]
-        except Exception as e:
+
+            if field.concrete:
+                if not base_fields or key == field.column:
+                    record[key] = record0[key]
+
+        except Exception:
             continue
 
     return record
-
 
 class ModelUtilities:
     @staticmethod

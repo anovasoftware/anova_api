@@ -227,7 +227,7 @@ class GridUtility(object):
 
     def get_query_filter(self):
         base_filters = {
-            'status_id': status_constants.ACTIVE,
+            # 'status_id': status_constants.ACTIVE,
         }
 
         filters = {
