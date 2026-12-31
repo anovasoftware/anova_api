@@ -12,7 +12,7 @@ from copy import deepcopy
 
 class Form019APIView(AuthorizedResFormAPIView):
     process_id = process_constants.FORM_019
-    form_id = form_constants.BOOKING
+    form_id = form_constants.RESERVATION
 
     def __init__(self):
         super().__init__()
