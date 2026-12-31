@@ -1,4 +1,4 @@
-from typing import Optional
+from typing import Optional, Any
 from anova_api import settings
 from apps.base.utilities.user_utilities import get_user_travel_agency_company
 from apps.res.models import ReservationRoom, ReservationRoomGuest, Event
@@ -45,7 +45,7 @@ class Form019APIView(AuthorizedResFormAPIView):
         return value
 
     def get_collection(self, field):
-        collection = []
+        collection: list[dict[str, Any]] = []
 
         if field.name == 'reservation_rooms':
             reservation_rooms = ReservationRoom.objects.filter(
@@ -100,44 +100,7 @@ class Form019APIView(AuthorizedResFormAPIView):
             # Attach guests to their respective rooms
             for room in collection:
                 room['reservation_room_guests'] = guests_by_room[room['reservation_room_id']]
-        # elif field.name == 'reservation_room_guests':
-        #     reservation_room_guests = ReservationRoomGuest.objects.filter(
-        #         reservation_room__reservation_id=self.record_id,
-        #         reservation_room__status_id=status_constants.ACTIVE,
-        #         status_id=status_constants.ACTIVE,
-        #     ).order_by(
-        #         'reservation_room__order_by',
-        #         'guest_number',
-        #     ).values(
-        #         'reservation_room_guest_id',
-        #         'reservation_room_id',
-        #         'reservation_room__order_by',
-        #         'status_id',
-        #         'person_id',
-        #         'occupancy_type_id',
-        #         'guest_number',
-        #         'booking_first_name',
-        #         'booking_last_name',
-        #         'booking_middle_name',
-        #         'booking_birth_date',
-        #         'booking_gender_type_id',
-        #     )
-        #     collection = list(reservation_room_guests)
-        #     if settings.DEBUG and self.record_id == 'new':
-        #         collection = RESERVATION_ROOM_GUESTS_TEST_DATA
-        # elif field.name == 'reservation_prices':
-        #     reservation_prices = ReservationPrice.objects.filter(
-        #         reservation_id=self.record_id,
-        #         status_id=status_constants.ACTIVE,
-        #     ).order_by(
-        #     ).values(
-        #         'reservation_price_id',
-        #         'type_id',
-        #     )
-        #     collection = list(reservation_prices)
-        # else:
-        #     collection = super().get_collection(field)
-        #
+
         return collection
 
     def get_reservation_rooms(self):

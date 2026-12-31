@@ -385,18 +385,18 @@
     "fields": {
       "type_id": "602",
       "status_id": "001",
-      "description": "Booking Reservation",
-      "header": "Booking",
+      "description": "Reservation",
+      "header": "Reservation",
       "data_source_application": "res",
       "data_source_model_name": "Reservation",
       "save_button_label": "Save",
       "save_button_action": "saveAndClose",
       "grouping": "Reservations",
-      "form_key": "BOOKING",
+      "form_key": "RESERVATION",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-08-27 00:00+0000",
-      "last_updated": "2026-08-27 00:00+0000"  
+      "last_updated": "2026-12-30 00:00+0000"  
     }
   }
 ,  {
@@ -5599,6 +5599,33 @@
   }
 ,  {
     "model": "static.Menu",
+    "pk": "00B",
+    "fields": {
+      "type_id": "02B",
+      "status_id": "001",
+      "parent_menu_id": "009",
+      "page_id": "011",
+      "grid_id": "000",
+      "hotel_type_id": "000",
+      "order_by": "30.30.10",
+      "description": "Property Setup",
+      "title": "Property Setup",
+      "sub_title": "Property setup and configuration",
+      "breadcrumb_name": "Setup",
+      "route": "",
+      "params": "",
+      "icon": "business",
+      "hotel_required": true,
+      "grouping": "Navigation",
+      "menu_key": "PROPERTY_SETUP",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2026-04-17 00:00+0000",
+      "last_updated": "2026-04-17 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.Menu",
     "pk": "00C",
     "fields": {
       "type_id": "02B",
@@ -6016,7 +6043,7 @@
       "description": "Reservation Management",
       "title": "Reservation Management",
       "sub_title": "Reservation Management",
-      "breadcrumb_name": "Reservations",
+      "breadcrumb_name": "Reservation Management",
       "route": "",
       "params": "",
       "icon": "event",
@@ -6054,33 +6081,6 @@
       "internal_comment": "",
       "created_date": "2026-06-18 00:00+0000",
       "last_updated": "2026-06-18 00:00+0000"  
-    }
-  }
-,  {
-    "model": "static.Menu",
-    "pk": "00B",
-    "fields": {
-      "type_id": "02B",
-      "status_id": "001",
-      "parent_menu_id": "009",
-      "page_id": "011",
-      "grid_id": "000",
-      "hotel_type_id": "000",
-      "order_by": "30.30.10",
-      "description": "Property Setup",
-      "title": "Property Setup",
-      "sub_title": "Property setup and configuration",
-      "breadcrumb_name": "Setup",
-      "route": "",
-      "params": "",
-      "icon": "business",
-      "hotel_required": true,
-      "grouping": "Navigation",
-      "menu_key": "PROPERTY_SETUP",
-      "static_flag": "Y",
-      "internal_comment": "",
-      "created_date": "2026-04-17 00:00+0000",
-      "last_updated": "2026-04-17 00:00+0000"  
     }
   }
 ,  {
@@ -6337,20 +6337,20 @@
       "grid_id": "000",
       "hotel_type_id": "000",
       "order_by": "10.30",
-      "description": "Booking Management",
-      "title": "Booking Management",
-      "sub_title": "Bookings",
-      "breadcrumb_name": "Bookings",
+      "description": "Reservations",
+      "title": "Reservations",
+      "sub_title": "Reservations",
+      "breadcrumb_name": "Reservations",
       "route": "",
       "params": "",
       "icon": "book_online",
       "hotel_required": true,
       "grouping": "Navigation",
-      "menu_key": "BOOKING_MANAGEMENT",
+      "menu_key": "RESERVATION_MANAGEMENT",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-08-08 00:00+0000",
-      "last_updated": "2026-08-08 00:00+0000"  
+      "last_updated": "2026-12-30 00:00+0000"  
     }
   }
 ,  {
@@ -6378,6 +6378,22 @@
       "internal_comment": "",
       "created_date": "2026-08-23 00:00+0000",
       "last_updated": "2026-08-23 00:00+0000"  
+    }
+  }
+,  {
+    "model": "static.Page",
+    "pk": "000",
+    "fields": {
+      "type_id": "000",
+      "status_id": "001",
+      "code": "N/A",
+      "description": "Not Applicable",
+      "grouping": "Public",
+      "page_key": "NOT_APPLICABLE",
+      "static_flag": "Y",
+      "internal_comment": "",
+      "created_date": "2025-06-25 00:00+0000",
+      "last_updated": "2025-06-25 00:00+0000"  
     }
   }
 ,  {
@@ -6422,22 +6438,6 @@
       "description": "Modules",
       "grouping": "Public",
       "page_key": "MODULES",
-      "static_flag": "Y",
-      "internal_comment": "",
-      "created_date": "2025-06-25 00:00+0000",
-      "last_updated": "2025-06-25 00:00+0000"  
-    }
-  }
-,  {
-    "model": "static.Page",
-    "pk": "000",
-    "fields": {
-      "type_id": "000",
-      "status_id": "001",
-      "code": "N/A",
-      "description": "Not Applicable",
-      "grouping": "Public",
-      "page_key": "NOT_APPLICABLE",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2025-06-25 00:00+0000",
@@ -6642,14 +6642,14 @@
     "fields": {
       "type_id": "000",
       "status_id": "001",
-      "code": "Bookings",
-      "description": "Booking Management",
+      "code": "Reservations",
+      "description": "Reservation Management",
       "grouping": "Reservation",
-      "page_key": "BOOKING_MANAGEMENT",
+      "page_key": "RESERVATION_MANAGEMENT",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-08-13 00:00+0000",
-      "last_updated": "2026-08-13 00:00+0000"  
+      "last_updated": "2026-12-30 00:00+0000"  
     }
   }
 ,  {
@@ -6658,14 +6658,14 @@
     "fields": {
       "type_id": "000",
       "status_id": "001",
-      "code": "Booking",
-      "description": "Booking",
+      "code": "Reservation",
+      "description": "Reservation",
       "grouping": "Reservation",
-      "page_key": "BOOKING",
+      "page_key": "RESERVATION",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-08-17 00:00+0000",
-      "last_updated": "2026-08-17 00:00+0000"  
+      "last_updated": "2026-12-30 00:00+0000"  
     }
   }
 ,  {
@@ -7736,8 +7736,8 @@
       "status_id": "001",
       "form_id": "000",
       "page_id": "017",
-      "description": "Bookings",
-      "title": "Bookings",
+      "description": "Reservations",
+      "title": "Reservations",
       "display_as": "",
       "can_create": true,
       "can_read": true,
@@ -7746,17 +7746,17 @@
       "can_import": false,
       "selectable": false,
       "display_pk": false,
-      "create_button_label": "Create New Booking",
+      "create_button_label": "Create New Reservation",
       "row_action": "update",
       "data_source_application": "res",
       "data_source_model_name": "Reservation",
       "order_by": "reservation_id",
       "grouping": "Cruise Setup",
-      "grid_key": "BOOKINGS",
+      "grid_key": "RESERVATIONS",
       "static_flag": "Y",
       "internal_comment": "",
       "created_date": "2026-08-13 00:00+0000",
-      "last_updated": "2026-08-13 00:00+0000"  
+      "last_updated": "2026-12-30 00:00+0000"  
     }
   }
 ,  {

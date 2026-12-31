@@ -17,5 +17,6 @@ class Grid024Utility(GridHotelUtility):
 
 class Grid024APIView(GridHotelAPIView):
     process_id = process_constants.GRID_BOOKINGS
-    grid_id = grid_constants.BOOKINGS
+    grid_id = grid_constants.RESERVATIONS
+
     grid_utility_class = Grid024Utility
